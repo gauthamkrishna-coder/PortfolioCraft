@@ -1,0 +1,1277 @@
+/* ==========================================================
+   PortfolioCraft Builder
+   Part 1
+   Global + Layout + Form
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f4f7fb;
+
+    color:#1f2937;
+
+}
+
+/* ===========================
+        VARIABLES
+=========================== */
+
+:root{
+
+    --primary:#2563eb;
+
+    --primaryDark:#1d4ed8;
+
+    --light:#ffffff;
+
+    --gray:#6b7280;
+
+    --border:#e5e7eb;
+
+    --shadow:0 15px 40px rgba(0,0,0,.08);
+
+    --radius:18px;
+
+}
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+.navbar{
+
+    background:white;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.06);
+
+    padding:18px 0;
+
+}
+
+.navbar-brand{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:var(--primary)!important;
+
+}
+
+/* ===========================
+        BUILDER LAYOUT
+=========================== */
+
+.builder-wrapper{
+
+    padding:50px 0;
+
+}
+
+.builder-grid{
+
+    display:grid;
+
+    grid-template-columns:380px 1fr;
+
+    gap:35px;
+
+    align-items:start;
+
+}
+
+/* ===========================
+        FORM PANEL
+=========================== */
+
+.form-panel{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+
+    position:sticky;
+
+    top:25px;
+
+}
+
+.form-panel h3{
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+.form-control{
+
+    margin-bottom:18px;
+
+    border-radius:12px;
+
+    padding:12px;
+
+    border:1px solid var(--border);
+
+}
+
+.form-control:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+.form-actions{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.btn{
+
+    border-radius:12px;
+
+    padding:13px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+}
+/* ==========================================================
+   RESUME PREVIEW (A4)
+========================================================== */
+
+.resume-preview{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.portfolio{
+
+    width:794px;
+
+    background:white;
+
+    border-radius:18px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+
+    padding:15px;
+
+    transition:.35s;
+
+    overflow:visible;
+
+    word-wrap:break-word;
+
+    overflow-wrap:anywhere;
+
+}
+
+/* ==========================================================
+   COMMON HEADER
+========================================================== */
+
+.resume-header{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    border-bottom:2px solid #e5e7eb;
+
+    padding-bottom:25px;
+
+}
+
+.profile{
+
+    width:140px;
+
+    height:140px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid var(--primary);
+
+    margin-bottom:18px;
+
+}
+
+.resume-header h1{
+
+    font-size:36px;
+
+    font-weight:700;
+
+    word-break:break-word;
+
+}
+
+.resume-header h5{
+
+    font-size:20px;
+
+    color:var(--primary);
+
+    margin-top:8px;
+
+    word-break:break-word;
+
+}
+
+.contact-row{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+    margin-top:20px;
+
+}
+
+.contact-row span{
+
+    background:#eff6ff;
+
+    padding:10px 16px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    word-break:break-all;
+
+}
+
+.resume-section{
+
+    margin-top:30px;
+
+}
+
+.resume-section h3{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+    font-weight:600;
+
+}
+
+.resume-section p{
+
+    line-height:1.8;
+
+}
+
+/* ==========================================================
+   MODERN TEMPLATE
+========================================================== */
+
+.modern-template{
+
+    display:block;
+
+}
+
+.modern-template .resume-header{
+
+    text-align:center;
+
+}
+
+/* ==========================================================
+   SIDEBAR TEMPLATE
+========================================================== */
+
+.sidebar-template{
+
+    display:grid;
+
+    grid-template-columns:240px 1fr;
+
+    padding:0;
+
+}
+
+.sidebar-template .resume-sidebar{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    min-height:1123px;
+
+}
+
+.sidebar-template .profile{
+
+    border:4px solid white;
+
+}
+
+.sidebar-template h2{
+
+    font-size:28px;
+
+    margin-top:15px;
+
+    word-break:break-word;
+
+}
+
+.sidebar-template h5{
+
+    color:#dbeafe;
+
+    margin-bottom:30px;
+
+    word-break:break-word;
+
+}
+
+.sidebar-template .contact-row{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    margin-top:25px;
+
+}
+
+.sidebar-template .contact-row span{
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    text-align:left;
+
+    word-break:break-all;
+
+}
+
+.sidebar-template .resume-content{
+
+    padding:45px;
+
+}
+
+.sidebar-template .resume-section{
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================================================
+   MINIMAL TEMPLATE
+========================================================== */
+
+.minimal-template{
+
+    box-shadow:none;
+
+    border:2px solid #d1d5db;
+
+    border-radius:0;
+
+}
+
+.minimal-template .resume-header{
+
+    text-align:left;
+
+    border-bottom:1px solid #d1d5db;
+
+}
+
+.minimal-template .profile{
+
+    display:none;
+
+}
+
+.minimal-template h1{
+
+    color:#111827;
+
+}
+
+.minimal-template h5{
+
+    color:#555;
+
+}
+
+.minimal-template .resume-section h3{
+
+    color:#111827;
+
+    border-bottom:1px solid #ddd;
+
+    padding-bottom:8px;
+
+}
+
+.minimal-template .contact-row span{
+
+    background:transparent;
+
+    padding:0;
+
+}
+/* ==========================================================
+   SKILLS
+========================================================== */
+
+.skill-container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:15px;
+
+}
+
+.skill{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.skill:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================================
+   PROJECTS
+========================================================== */
+
+.project-card{
+
+    background:#f8fafc;
+
+    border-left:5px solid #2563eb;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    margin-bottom:15px;
+
+}
+
+.project-card h5{
+
+    margin-bottom:8px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.project-card p{
+
+    color:#6b7280;
+
+    margin:0;
+
+    line-height:1.6;
+
+}
+
+/* ==========================================================
+   FLOATING SETTINGS BUTTON
+========================================================== */
+
+.settings-fab{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:60px;
+
+    height:60px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+
+    z-index:999;
+
+    transition:.3s;
+
+}
+
+.settings-fab:hover{
+
+    transform:rotate(45deg);
+
+}
+
+/* ==========================================================
+   SETTINGS PANEL
+========================================================== */
+
+.settings-panel{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:105px;
+
+    width:230px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:16px;
+
+    box-shadow:0 18px 45px rgba(0,0,0,.12);
+
+    display:none;
+
+    z-index:999;
+
+}
+
+.settings-panel.show{
+
+    display:block;
+
+}
+
+.settings-panel h5{
+
+    margin-bottom:12px;
+
+    font-weight:600;
+
+}
+
+.theme-option{
+
+    width:100%;
+
+    border:none;
+
+    background:#f3f4f6;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.theme-option:hover{
+
+    background:#dbeafe;
+
+}
+
+/* ==========================================================
+   COLOR THEMES
+========================================================== */
+
+.theme-blue{
+
+    --primary:#2563eb;
+
+}
+
+.theme-green{
+
+    --primary:#16a34a;
+
+}
+
+.theme-purple{
+
+    --primary:#7c3aed;
+
+}
+
+.theme-dark{
+
+    --primary:#111827;
+
+}
+
+/* Update colors automatically */
+
+.theme-blue .skill,
+.theme-green .skill,
+.theme-purple .skill,
+.theme-dark .skill{
+
+    background:var(--primary);
+
+}
+
+.theme-blue .project-card,
+.theme-green .project-card,
+.theme-purple .project-card,
+.theme-dark .project-card{
+
+    border-left-color:var(--primary);
+
+}
+
+.theme-blue .resume-section h3,
+.theme-green .resume-section h3,
+.theme-purple .resume-section h3,
+.theme-dark .resume-section h3{
+
+    color:var(--primary);
+
+}
+
+.theme-blue .profile,
+.theme-green .profile,
+.theme-purple .profile,
+.theme-dark .profile{
+
+    border-color:var(--primary);
+
+}
+
+/* ==========================================================
+   SMOOTH TRANSITIONS
+========================================================== */
+
+.portfolio,
+.resume-section,
+.skill,
+.project-card,
+.theme-option{
+
+    transition:.3s ease;
+
+}
+/* ==========================================================
+   PRINT (PDF EXPORT)
+========================================================== */
+
+@media print{
+
+    /* Hide everything except resume */
+
+    body *{
+
+        visibility:hidden !important;
+
+    }
+
+    .portfolio,
+    .portfolio *{
+
+        visibility:visible !important;
+
+    }
+
+    .portfolio{
+
+        position:absolute;
+
+        left:0;
+
+        top:0;
+
+        width:210mm;
+
+        min-height:297mm;
+
+        margin:0;
+
+        padding:18mm;
+
+        border:none;
+
+        border-radius:0;
+
+        box-shadow:none;
+
+        background:white !important;
+
+        color:black !important;
+
+        overflow:visible;
+
+    }
+
+    .resume-section{
+
+        page-break-inside:avoid;
+
+        break-inside:avoid;
+
+    }
+
+    .project-card{
+
+        page-break-inside:avoid;
+
+        break-inside:avoid;
+
+    }
+
+    .skill{
+
+        color:white !important;
+
+        print-color-adjust:exact;
+
+        -webkit-print-color-adjust:exact;
+
+    }
+
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media(max-width:1200px){
+
+    .builder-grid{
+
+        grid-template-columns:330px 1fr;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .builder-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .form-panel{
+
+        position:static;
+
+        margin-bottom:30px;
+
+    }
+
+    .portfolio{
+
+        width:100%;
+
+        min-height:auto;
+
+    }
+
+    .sidebar-template{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .sidebar-template .resume-sidebar{
+
+        min-height:auto;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .portfolio{
+
+        padding:25px;
+
+    }
+
+    .resume-header h1{
+
+        font-size:28px;
+
+    }
+
+    .resume-header h5{
+
+        font-size:18px;
+
+    }
+
+    .contact-row{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .profile{
+
+        width:110px;
+
+        height:110px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .portfolio{
+
+        padding:18px;
+
+    }
+
+    .resume-section h3{
+
+        font-size:20px;
+
+    }
+
+    .project-card{
+
+        padding:15px;
+
+    }
+
+    .settings-fab{
+
+        width:52px;
+
+        height:52px;
+
+        right:20px;
+
+        bottom:20px;
+
+    }
+
+    .settings-panel{
+
+        width:200px;
+
+        right:20px;
+
+    }
+
+}
+
+/* ==========================================================
+   UTILITIES
+========================================================== */
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.mt-2{
+
+    margin-top:10px;
+
+}
+
+.mt-3{
+
+    margin-top:20px;
+
+}
+
+.mb-2{
+
+    margin-bottom:10px;
+
+}
+
+.mb-3{
+
+    margin-bottom:20px;
+
+}
+
+.hidden{
+
+    display:none !important;
+
+}
+
+/* ==========================================================
+   END OF BUILDER.CSS
+========================================================== */
+.resume-section{
+
+    page-break-inside: avoid;
+
+    break-inside: avoid;
+
+}
+
+.project-card{
+
+    page-break-inside: avoid;
+
+    break-inside: avoid;
+
+}
+
+.education-preview-card{
+
+    page-break-inside: avoid;
+
+    break-inside: avoid;
+
+}
+#portfolioPreview{
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 15mm;
+    background: white;
+    box-sizing: border-box;
+}
+/* =======================================================
+MODERN TEMPLATE
+======================================================= */
+
+.modern-template{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.12);
+
+}
+
+.modern-template .resume-header{
+
+    text-align:center;
+
+    border-bottom:3px solid #3b82f6;
+
+    padding-bottom:25px;
+
+    margin-bottom:30px;
+
+}
+
+.modern-template .profile{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    border:5px solid #3b82f6;
+
+    object-fit:cover;
+
+    margin-bottom:15px;
+
+}
+
+.modern-template .resume-section h3{
+
+    color:#2563eb;
+
+    border-bottom:2px solid #dbeafe;
+
+    padding-bottom:8px;
+
+}
+
+.modern-template .skill{
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:30px;
+
+    padding:6px 14px;
+
+    display:inline-block;
+
+    margin:4px;
+
+}
+
+.modern-template .project-card{
+
+    border-left:5px solid #2563eb;
+
+    background:#f8fbff;
+
+}
+
+
+
+/* =======================================================
+SIDEBAR TEMPLATE
+======================================================= */
+
+.sidebar-template{
+
+    background:white;
+
+    border:1px solid #ddd;
+
+    border-left:12px solid #1f2937;
+
+    padding:30px;
+
+}
+
+.sidebar-template .resume-header{
+
+    text-align:left;
+
+    border-bottom:2px solid #d1d5db;
+
+    padding-bottom:20px;
+
+    margin-bottom:30px;
+
+}
+
+.sidebar-template .profile{
+
+    width:100px;
+
+    height:100px;
+
+    border-radius:10px;
+
+    float:right;
+
+    margin-left:20px;
+
+    object-fit:cover;
+
+}
+
+.sidebar-template .resume-section{
+
+    border-left:4px solid #1f2937;
+
+    padding-left:18px;
+
+    margin-bottom:30px;
+
+}
+
+.sidebar-template .resume-section h3{
+
+    color:#111827;
+
+}
+
+.sidebar-template .skill{
+
+    background:#374151;
+
+    color:white;
+
+    border-radius:6px;
+
+    padding:6px 10px;
+
+    display:inline-block;
+
+    margin:4px;
+
+}
+
+.sidebar-template .project-card{
+
+    background:#f5f5f5;
+
+    border-left:4px solid #374151;
+
+}
+
+
+
+/* =======================================================
+MINIMAL TEMPLATE
+======================================================= */
+
+.minimal-template{
+
+    background:white;
+
+    padding:30px;
+
+    box-shadow:none;
+
+}
+
+.minimal-template .resume-header{
+
+    text-align:left;
+
+    border-bottom:1px solid #000;
+
+    padding-bottom:15px;
+
+    margin-bottom:25px;
+
+}
+
+.minimal-template .profile{
+
+    display:none;
+
+}
+
+.minimal-template .resume-section{
+
+    margin-bottom:25px;
+
+}
+
+.minimal-template .resume-section h3{
+
+    color:black;
+
+    border-bottom:1px solid #555;
+
+    padding-bottom:5px;
+
+    font-size:20px;
+
+}
+
+.minimal-template .skill{
+
+    display:inline-block;
+
+    border:1px solid #444;
+
+    color:#222;
+
+    background:white;
+
+    border-radius:0;
+
+    padding:4px 10px;
+
+    margin:3px;
+
+}
+
+.minimal-template .project-card{
+
+    background:white;
+
+    border:1px solid #ddd;
+
+    box-shadow:none;
+
+}
